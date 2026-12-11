@@ -1,80 +1,49 @@
-<div data-importer="image" align="center">
-  <img data-importer="image" height="150" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif"  />
-</div>
+<h1 align="center">Hi, I'm Ishan 👋</h1>
 
-###
+<p align="center">
+  <b>Electronics & Computer Engineering @ IOE Pulchowk Campus, Nepal</b><br>
+  Building agentic AI and NLP systems — and the hardware that runs them.
+</p>
 
-<div data-importer="socials" align="center">
-  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="instagram logo"  />
-</div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/YOUR_HANDLE"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://github.com/subediishan"><img src="https://img.shields.io/github/followers/subediishan?style=for-the-badge&logo=github&label=Follow" alt="GitHub followers"></a>
+</p>
 
-###
+---
 
-<br clear="both">
+### About me
 
-<h1 data-importer="text" align="center">Hiii 👋</h1>
+- 🎓 Third-year BEI student at Pulchowk Campus, Tribhuvan University
+- 🧠 Focus: LLMs, RAG, and agentic AI, with a side of hardware acceleration for ML inference
+- 🔬 Currently: cross-lingual retrieval for Nepali and Romanized Nepali queries, and an LLM agent backed by FPGA-accelerated inference
+- ♟️ Off-screen: chess
 
-###
+### Featured projects
 
-<h3 data-importer="text" align="left">👩‍💻  About Me</h3>
+| Project | What it does | Stack |
+|---|---|---|
+| **[FakeNewsDetection](https://github.com/subediishan/FakeNewsDetection)** | Fake news classifier with a web UI (FakeScope) | Python, PyTorch, Next.js |
+| **Nepali RAG Retrieval** | Benchmarks BGE-M3 dense / sparse / hybrid retrieval when English documents are queried in Nepali, Romanized Nepali, and code-switched text | Python, BGE-M3, FAISS |
+| **FPGA SLM Agent** *(in progress)* | LangGraph agent whose small language model runs on a custom transformer accelerator on a PYNQ-Z2 | LangGraph, Verilog, PYNQ |
+| **LeNet-1 FPGA Accelerator** | INT8-quantized CNN on MNIST, inferred on a systolic-array GEMM kernel with an FSM controller | PyTorch, Verilog |
 
-###
+<!-- Replace bold names with repo links once each repo is public -->
 
-<p data-importer="text" align="left">👋 Hi, I'm Ishan, an Electronics Engineering student at Pulchowk Engineering Campus, Nepal.<br><br>🎯 Interested in AI/ML, Deep Learning, and LLMs.<br>🤖 Exploring Transformers, RAG, and Agentic AI.<br>💻 Building projects and implementing research papers.<br>📚 learning, experimenting, and building.<br>⚡ In my free time I play chess</p>
+### Tech stack
 
-###
+**ML / AI:** ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
 
-<h3 data-importer="text" align="left">🛠 Language and tools</h3>
+**Backend / Web:** ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat&logo=sqlalchemy&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 
-###
+**Hardware:** ![Verilog](https://img.shields.io/badge/Verilog-555555?style=flat) ![PYNQ](https://img.shields.io/badge/PYNQ--Z2-E01F27?style=flat) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black) ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
 
-<div data-importer="techs" align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-line-wordmark.svg" height="40" alt="amazonwebservices logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" alt="c logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="40" alt="fastapi logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="40" alt="jupyter logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="linux logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/notion/notion-original.svg" height="40" alt="notion logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="40" alt="numpy logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="40" alt="pandas logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" height="40" alt="pytorch logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlalchemy/sqlalchemy-original.svg" height="40" alt="sqlalchemy logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="40" alt="sqlite logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="40" alt="tailwindcss logo"  />
-</div>
+**Tools:** ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white) ![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat&logo=latex&logoColor=white)
 
-###
+### GitHub activity
 
-<h3 data-importer="text" align="left">🔥   My Stats :</h3>
-
-###
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=subediishan&show_icons=true&hide_border=true&count_private=true" height="150" alt="GitHub stats">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=subediishan&layout=compact&hide_border=true" height="150" alt="Top languages">
+</p>
