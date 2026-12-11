@@ -1,8 +1,13 @@
 <h1 align="center">Hi, I'm Ishan 👋</h1>
 
 <p align="center">
-  <b>Electronics & Computer Engineering @ IOE Pulchowk Campus, Nepal</b><br>
-  Building agentic AI and NLP systems 
+  <b>Electronics & Computer Engineering @ IOE Pulchowk Campus, Nepal</b>
+</p>
+
+<p align="center">
+  <a href="https://github.com/subediishan">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=58A6FF&background=FFFFFF00&center=true&vCenter=true&width=500&lines=Building+agentic+AI+and+NLP+systems;Exploring+LLMs+%26+RAG;Cross-lingual+retrieval+for+Nepali;Always+learning%2C+always+building" alt="Typing SVG">
+  </a>
 </p>
 
 <p align="center">
@@ -37,10 +42,3 @@
 **Hardware:** ![Verilog](https://img.shields.io/badge/Verilog-555555?style=flat) ![PYNQ](https://img.shields.io/badge/PYNQ--Z2-E01F27?style=flat) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black) ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
 
 **Tools:** ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white) ![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat&logo=latex&logoColor=white)
-
-### GitHub activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=subediishan&show_icons=true&hide_border=true&count_private=true" height="150" alt="GitHub stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=subediishan&layout=compact&hide_border=true" height="150" alt="Top languages">
-</p>
