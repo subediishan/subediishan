@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Electronics & Computer Engineering @ IOE Pulchowk Campus, Nepal</b><br>
-  Building agentic AI and NLP systems — and the hardware that runs them.
+  Building agentic AI and NLP systems 
 </p>
 
 <p align="center">
@@ -16,8 +16,7 @@
 ### About me
 
 - 🎓 Third-year BEI student at Pulchowk Campus, Tribhuvan University
-- 🧠 Focus: LLMs, RAG, and agentic AI, with a side of hardware acceleration for ML inference
-- 🔬 Currently: cross-lingual retrieval for Nepali and Romanized Nepali queries, and an LLM agent backed by FPGA-accelerated inference
+- 🧠 Focus: LLMs, RAG, and agentic AI
 - ♟️ Off-screen: chess
 
 ### Featured projects
@@ -25,8 +24,6 @@
 | Project | What it does | Stack |
 |---|---|---|
 | **[FakeNewsDetection](https://github.com/subediishan/FakeNewsDetection)** | Fake news classifier with a web UI (FakeScope) | Python, PyTorch, Next.js |
-| **Nepali RAG Retrieval** | Benchmarks BGE-M3 dense / sparse / hybrid retrieval when English documents are queried in Nepali, Romanized Nepali, and code-switched text | Python, BGE-M3, FAISS |
-| **FPGA SLM Agent** *(in progress)* | LangGraph agent whose small language model runs on a custom transformer accelerator on a PYNQ-Z2 | LangGraph, Verilog, PYNQ |
 | **LeNet-1 FPGA Accelerator** | INT8-quantized CNN on MNIST, inferred on a systolic-array GEMM kernel with an FSM controller | PyTorch, Verilog |
 
 <!-- Replace bold names with repo links once each repo is public -->
