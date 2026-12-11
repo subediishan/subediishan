@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Ishan 👋</h1>
 
 <p align="center">
-  <b>Electronics & Computer Engineering @ IOE Pulchowk Campus, Nepal</b>
+  <b>Electronics Engineering Student @ IOE Pulchowk Campus, Nepal</b>
 </p>
 
 <p align="center">
